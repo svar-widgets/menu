@@ -1,7 +1,7 @@
 <script lang="ts">
 	import ActionMenu from "./ActionMenu.svelte";
-	import { prepareMenuData } from "../helpers";
-	import type { IMenuOption, IMenuOptionClick, TID } from "../types";
+	import { prepareMenuData } from "../helpers/index.js";
+	import type { IMenuOption, IMenuOptionClick, TID } from "../types.js";
 
 	type Props = {
 		css?: string;

@@ -4,7 +4,7 @@ import DropDownMenu from "./components/DropDownMenu.svelte";
 import ContextMenu from "./components/ContextMenu.svelte";
 import ActionMenu from "./components/ActionMenu.svelte";
 
-export { registerMenuItem } from "./helpers";
+export { registerMenuItem } from "./helpers/index.js";
 export { Menu, MenuBar, DropDownMenu, ContextMenu, ActionMenu };
 
 export type {
@@ -15,5 +15,5 @@ export type {
 	TMenuResolver,
 	TMenuFilter,
 	TMenuMount,
-} from "./types";
+} from "./types.js";
 export type { TPosition } from "@svar-ui/lib-dom";

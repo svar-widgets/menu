@@ -7,7 +7,7 @@
 		IMenuOptionClick,
 		TMenuFilter,
 		TMenuResolver,
-	} from "../types";
+	} from "../types.js";
 
 	type Props = {
 		options?: IMenuOption[];

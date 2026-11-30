@@ -3,7 +3,7 @@
 	import type { TPosition } from "@svar-ui/lib-dom";
 	import { Portal } from "@svar-ui/svelte-core";
 	import Menu from "./Menu.svelte";
-	import type { IMenuOption, IMenuOptionClick, TMenuMount } from "../types";
+	import type { IMenuOption, IMenuOptionClick, TMenuMount } from "../types.js";
 
 	type Props = {
 		options?: IMenuOption[];

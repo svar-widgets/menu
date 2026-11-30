@@ -2,7 +2,7 @@
 	import type { Snippet } from "svelte";
 	import { Portal } from "@svar-ui/svelte-core";
 	import Menu from "./Menu.svelte";
-	import { filterMenu } from "../helpers";
+	import { filterMenu } from "../helpers/index.js";
 	import { locateID, type TPosition } from "@svar-ui/lib-dom";
 	import type {
 		IMenuOption,
@@ -10,7 +10,7 @@
 		TMenuFilter,
 		TMenuMount,
 		TMenuResolver,
-	} from "../types";
+	} from "../types.js";
 
 	type Props = {
 		options?: IMenuOption[];

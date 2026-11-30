@@ -10,13 +10,13 @@
 	import { onMount } from "svelte";
 
 	import MenuOption from "./MenuOption.svelte";
-	import { prepareMenuData } from "../helpers";
+	import { prepareMenuData } from "../helpers/index.js";
 	import type {
 		IMenuOption,
 		IMenuOptionClick,
 		TID,
 		TMenuMount,
-	} from "../types";
+	} from "../types.js";
 
 	type Props = {
 		options?: IMenuOption[];

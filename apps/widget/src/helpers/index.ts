@@ -1,6 +1,6 @@
 import type { Component } from "svelte";
 import { uid } from "@svar-ui/lib-dom";
-import type { IMenuItemProps, IMenuOption } from "../types";
+import type { IMenuItemProps, IMenuOption } from "../types.js";
 
 export function walkData(
 	data: IMenuOption[],

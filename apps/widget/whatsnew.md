@@ -1,3 +1,9 @@
+## 2.6.3
+
+### Fixes
+
+- Module resolution breaks in strict ESM setups
+
 ## 2.6.2
 
 ### Updates

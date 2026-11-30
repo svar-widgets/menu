@@ -6,7 +6,7 @@ catalog:
   "@sveltejs/package": ^2.5.7
   "@sveltejs/vite-plugin-svelte": ^7.1.2
   "@svar-ui/lib-dom": "0.14.2"
-  "@svar-ui/svelte-core": "2.6.2"
+  "@svar-ui/svelte-core": "2.6.3"
   glob: ^13.0.6
   playwright: 1.60.0
   svelte: 5.56.9

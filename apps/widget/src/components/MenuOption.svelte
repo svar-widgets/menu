@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { setID } from "@svar-ui/lib-dom";
-	import { getItemHandler } from "../helpers";
-	import type { IMenuOption, TID } from "../types";
+	import { getItemHandler } from "../helpers/index.js";
+	import type { IMenuOption, TID } from "../types.js";
 
 	type Props = {
 		option: IMenuOption;
